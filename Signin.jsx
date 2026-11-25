@@ -67,7 +67,6 @@ const Signin = () => {
   };
 
   // Render Wrapper only after successful login
-  console.log("loggedIn ------------------", loggedIn)
   if (loggedIn) {
     return <Wrapper isLoggedIn={true} />;
   }
