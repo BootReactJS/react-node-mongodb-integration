@@ -28,7 +28,7 @@ const Signin = () => {
 
   };
 
-  const SigninBasic = async (event) => {
+  const SigninUserPassword = async (event) => {
     event.preventDefault();
 
     try {
@@ -84,7 +84,7 @@ const Signin = () => {
           <h2>Sign In</h2>
           <p className="subtitle">Use your account details below</p>
 
-          <form className="auth-form" onSubmit={SigninBasic}>
+          <form className="auth-form" onSubmit={SigninUserPassword}>
             <div className="input-group">
               <label htmlFor="signin-email">Email</label>
               <input
