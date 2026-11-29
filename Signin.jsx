@@ -38,7 +38,7 @@ const Signin = () => {
       const response = await axios.post(url, state);
 
 
-      toast.success("Successfully logged in");
+      toast.success("Successfully logged");
       setLoggedIn(true);
 
      console.log(response.data.token);
@@ -130,5 +130,4 @@ const Signin = () => {
     </div>
   );
 };
-
 export default Signin;
