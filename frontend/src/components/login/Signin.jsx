@@ -33,10 +33,7 @@ const Signin = () => {
 
     try {
 
-   /*   const  state= {
-          email: "upsign@gmail.com",
-          password: "upsign123"
-      } */
+ 
            
       const response = await axios.post(url, state);
 
