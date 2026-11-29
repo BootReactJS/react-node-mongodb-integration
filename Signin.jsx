@@ -33,7 +33,6 @@ const Signin = () => {
 
     try {
 
-  
            
       const response = await axios.post(url, state);
 
