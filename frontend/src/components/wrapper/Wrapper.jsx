@@ -24,7 +24,7 @@ export function Wrapper( {isLoggedIn} ){
     return (
         <div className="container">
              <Routes>
-                <Route path={"/"} element={ isLoggedIn? <Home /> : <Signin />}/>
+                <Route path={"*"} element={ isLoggedIn? <Home /> : <Signin />}/>
                 <Route path={"/products"} element={<Apis />}/>
                  <Route
                         path={"/redux"}
